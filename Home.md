@@ -3,13 +3,24 @@
 
 ### Failed Audits
 * Image elements do not have [alt] attributes
-  * De afbeeldingen hebben geen alternatieve tekst voor als de afbeelding niet kan worden ingeladen, of wanneer er gebruik wordt gemaakt van een screenreader.
+  * Probleem: De afbeeldingen hebben geen alternatieve tekst voor als de afbeelding niet kan worden ingeladen, of wanneer er gebruik wordt gemaakt van een screenreader.
+  * Oplossing: Voeg de [alt] attribute toe aan de image elementen. `<img alt="alternatieve tekst">`
 * Links do not have a discernible name
-  * Van twee linkjes op de pagina is het niet duidelijk waar ze heen leiden, omdat ze een afbeelding bevatten in plaats van tekst.
+  * Probleem: Van twee linkjes op de pagina is het niet duidelijk waar ze heen leiden, omdat ze een afbeelding bevatten in plaats van tekst.
+  * Oplossing: Voeg een aria-label attribute toe aan de links. `<a aria-label="Home">` en `<a aria-label="Nissewijs">
 * Background and foreground colors do not have a sufficient contrast ratio.
-  * Meerdere elementen hebben laag contrast, waardoor ze slecht leesbaar kunnen zijn.
+  * Probleem: Meerdere elementen hebben laag contrast, waardoor ze slecht leesbaar kunnen zijn.
+  * Oplossing: Gebruik een [contrast checker](https://coolors.co/contrast-checker/ffffff-f6af14) om het contrast te controleren, en gebruik eventueel een [contrast generator](https://www.learnui.design/tools/accessible-color-generator.html) om een beter passende kleur te kiezen.
 * `<video>` elements contain a <track> element with [kind="captions"]
-  * De video op de pagina heeft geen subtitels, waardoor deze compleet ontoegankelijk is voor mensen met doofheid of slechthorendheid, of mensen die geen geluid af kunnen spelen. 
+  * Probleem: De video op de pagina heeft geen subtitels, waardoor deze compleet ontoegankelijk is voor mensen met doofheid of slechthorendheid, of mensen die geen geluid af kunnen spelen.
+  * Oplossing: Voeg een `<track>` element toe aan het `<video>` element, zoals
+
+  `<video src="video.webm">`
+
+    `<track kind="captions" src="captions.vtt" />`
+
+  `</video>`
+
 
 ### Passed Audits
 * [aria-*] attributes match their roles
