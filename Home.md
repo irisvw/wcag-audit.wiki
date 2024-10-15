@@ -82,3 +82,21 @@
 - Op smallere schermen dienen de dropdowns geopent te worden met een '+' button. De button is een span en kan niet gefocust worden, waardoor ook op smallere schermen de dropdown niet geopent kan worden.
 
 ### Screen Reader
+- Geen van de afbeeldingen hebben alt tekst en worden voorgelezen als 'unlabeled graphic'.
+- De search button heeft geen label en wordt daarom voorgelezen als 'button'.
+- De 'next' en 'previous' button hebben zowel een aria-label met respectief 'next' en 'previous', maar hebben ook tekst in het element staan met respectief 'next' en 'previous', waardoor het wordt voorgelezen als 'next button next' en 'previous button previous'.
+- Elke keer als de carousel naar het eerste plaatje verschuift, wordt voorgelezen: '1 of 4 tab item'.
+- De knopjes bij de carousel worden voorgelezen, ondanks dat mensen met screen readers daar zeer waarschijnlijk niets aan hebben. 
+- Nadat ik bij de `<h2>` Welkom bij Basisschool Dreef aankom, kan ik niet meer verder omlaag navigeren. Om verder te komen moet ik naar de volgende heading springen, waardoor sommige content niet accessible is.
+- Er wordt een `<hr>` element. Wordt voorgelezen als 'separator'. Onnodig en vervelend.
+- De `<h3>` elementen in de tegels onderin de pagina worden allemaal in één keer voorgelezen.
+- Er worden soms onnodig headings gebruikt, waardoor het lastig is om door de headings te navigeren.
+- Als de cookie instellingen link wordt geklikt, wordt een pop-up window geopend, maar verschuift de focus van de screen reader daar niet heen. Je moet eerst de rest van de pagina doornavigeren voordat de reader naar de pop-up window gaat.
+
+### Interactive elements
+- De search button heeft geen label of beschrijvende tekst.
+- Van veel links is het niet duidelijk dat het een link is voor gebruikers zonder muis (en dus geen :hover).
+
+### Headings & Landmarks
+- Er worden vaak onnodige headings gebruikt: de `<h3>` elementen voor 'Veiligheid', 'Samen', 'Ontmoeting', en 'Ontwikkeling'. Er hoort geen content bij. Ze zijn niet interactable.
+- Er worden `<h3>`s gebruikt voor de links in de tegels onderaan de pagina. 
