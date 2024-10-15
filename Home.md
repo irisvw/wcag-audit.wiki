@@ -13,15 +13,25 @@
 
 ### Passed Audits
 * [aria-*] attributes match their roles
+  * Alle aria attributes zijn correct gebruikt.
 * [aria-hidden="true"] is not present on the document `<body>`
+  * De body is niet verstopt van assistive technologies.
 * [role]s have all required [aria-*] attributes
+  * Sommige aria roles hebben verplichte attributes. Deze zijn correct gebruikt, of er zijn geen aria roles gebruikt. 
 * Elements with an ARIA [role] that require children to contain a specific [role] have all required children.
+  * Sommige aria roles moeten child elementen bevatten met een bepaalde rol om geldig te zijn.
 * [role]s are contained by their required parent element
+  * Sommige aria rollen mogen alleen gebruikt worden als ze in een bepaald parent element staan.
 * [aria-*] attributes have valid values
+  * De ARIA attributen die zijn gebruikt hebben geldige waardes die kunnen worden geinterpreteerd door assistive technologies.
 * [aria-*] attributes are valid and not misspelled
+  * De ARIA attributen die zijn gebruikt hebben geldige waardes en geen spelfouten.
 * Buttons have an accessible name
+  * Buttons hebben of innerText die de button beschrijft, of een ARIA label die de button beschrijft.
 * [user-scalable="no"] is not used in the `<meta name="viewport">` element and the [maximum-scale] attribute is not less than 5.
+  * Inzoomen en uitzoomen wordt niet geblokkeerd voor de gebruiker, en de gebruiker kan minimaal 5x inzoomen. 
 * ARIA attributes are used as specified for the element's role
+  * De juiste ARIA attributes zijn 
 * [aria-hidden="true"] elements do not contain focusable descendents
 * Elements use only permitted ARIA attributes
   * Er zijn geen ARIA attributes gebruikt die niet bestaan, en er zijn geen spelfouten gemaakt in de ARIA attributes die worden gebruikt.
