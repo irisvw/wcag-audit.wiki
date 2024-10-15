@@ -31,11 +31,13 @@
 * [user-scalable="no"] is not used in the `<meta name="viewport">` element and the [maximum-scale] attribute is not less than 5.
   * Inzoomen en uitzoomen wordt niet geblokkeerd voor de gebruiker, en de gebruiker kan minimaal 5x inzoomen. 
 * ARIA attributes are used as specified for the element's role
-  * De juiste ARIA attributes zijn 
+  * De juiste ARIA attributes zijn gebruikt voor de ARIA rol. Een element met de checkbox rol moet bijvoorbeeld de aria-checked attribute bevatten.
 * [aria-hidden="true"] elements do not contain focusable descendents
+  * Elementen met het attribute aria-hidden="true" hebben geen child elementen die in focus kunnen worden gebracht. 
 * Elements use only permitted ARIA attributes
   * Er zijn geen ARIA attributes gebruikt die niet bestaan, en er zijn geen spelfouten gemaakt in de ARIA attributes die worden gebruikt.
 * [role] values are valid
+  * Elk element met een role heeft daarvoor een correcte waarde.
 * Document has a `<title>` element
   * De pagina heeft een `<title>` element in de `<head>`.
 * `<html>` element has a [lang] attribute
