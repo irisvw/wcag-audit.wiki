@@ -1,4 +1,4 @@
-# Lighthouse Test
+## Lighthouse Test
 ![image](https://github.com/user-attachments/assets/eaf91d14-fda8-4cf1-9a4a-bf9967e11444)
 
 ### Failed Audits
@@ -73,3 +73,12 @@
   * Er worden geen ARIA roles gebruikt die verouderd zijn en niet meer gebruikt mogen worden.
 * Image elements do not have [alt] attributes that are redundant text.
   * Afbeeldingen hebben geen alt tekst die precies overeenkomen met tekst die al bij de afbeelding staan, zodat dit niet dubbel wordt voorgelezen door een screen reader.
+
+## Handmatige tests
+### Keyboard
+- De 'volgende' en 'vorige' knoppen hebben de stijl :focus { outline:none; }, waardoor het onduidelijk is welk element wordt gefocust.
+- De indicator van welke foto de slideshow op zit, is focusable. Daarmee interacten is zinloos, omdat die selecteren naar de huidig actieve foto leidt. Degene die naar andere foto's leiden, hebben juist een tabIndex van -1 waardoor ze niet gefocust kunnen worden.
+- De dropdown menus openen niet als ze worden gefocust op wijdere schermen.
+- Op smallere schermen dienen de dropdowns geopent te worden met een '+' button. De button is een span en kan niet gefocust worden, waardoor ook op smallere schermen de dropdown niet geopent kan worden.
+
+### Screen Reader
