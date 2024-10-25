@@ -9,7 +9,7 @@
   * Oplossing: Voeg de [alt] attribute toe aan de image elementen. `<img alt="alternatieve tekst">`
 * Links do not have a discernible name
   * Probleem: Van twee linkjes op de pagina is het niet duidelijk waar ze heen leiden, omdat ze een afbeelding bevatten in plaats van tekst.
-  * Oplossing: Voeg een aria-label attribute toe aan de links. `<a aria-label="Home">` en `<a aria-label="Nissewijs">
+  * Oplossing: Voeg een aria-label attribute toe aan de links. `<a aria-label="Home">` en `<a aria-label="Nissewijs">`
 * Background and foreground colors do not have a sufficient contrast ratio.
   * Probleem: Meerdere elementen hebben laag contrast, waardoor ze slecht leesbaar kunnen zijn.
   * Oplossing: Gebruik een [contrast checker](https://coolors.co/contrast-checker/ffffff-f6af14) om het contrast te controleren, en gebruik eventueel een [contrast generator](https://www.learnui.design/tools/accessible-color-generator.html) om een beter passende kleur te kiezen.
